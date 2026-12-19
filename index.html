@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e.bookss – Course Books for BS English Students</title>
+  <meta name="description" content="Find your BS English course books semester by semester.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">e<span>.</span>bookss</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <nav>
+        <ul id="navList">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="container">
+        <div>
+          <h1>Find every course book for your BS English degree.</h1>
+          <p>Browse core texts in literature, linguistics, theory and ELT, organised by semester. Search, filter and save the books you need.</p>
+          <a href="books.html" class="btn btn-primary">Browse Books</a>
+          <a href="about.html" class="btn btn-ghost">How it works</a>
+        </div>
+        <div class="hero-art" aria-hidden="true">📚</div>
+      </div>
+    </div>
+
+    <section class="stats">
+      <div class="container grid grid-4">
+        <div class="stat"><b id="bookCount">25+</b><span>Course books</span></div>
+        <div class="stat"><b>8</b><span>Semesters</span></div>
+        <div class="stat"><b id="catCount">8</b><span>Categories</span></div>
+        <div class="stat"><b>Free</b><span>To use</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Pick your semester</h2>
+          <p>Jump straight to the books for your current term.</p>
+        </div>
+        <div class="grid grid-4">
+          <a class="card sem-card" href="books.html?sem=1"><div class="num">1</div><h3>Semester 1</h3></a>
+          <a class="card sem-card" href="books.html?sem=2"><div class="num">2</div><h3>Semester 2</h3></a>
+          <a class="card sem-card" href="books.html?sem=3"><div class="num">3</div><h3>Semester 3</h3></a>
+          <a class="card sem-card" href="books.html?sem=4"><div class="num">4</div><h3>Semester 4</h3></a>
+          <a class="card sem-card" href="books.html?sem=5"><div class="num">5</div><h3>Semester 5</h3></a>
+          <a class="card sem-card" href="books.html?sem=6"><div class="num">6</div><h3>Semester 6</h3></a>
+          <a class="card sem-card" href="books.html?sem=7"><div class="num">7</div><h3>Semester 7</h3></a>
+          <a class="card sem-card" href="books.html?sem=8"><div class="num">8</div><h3>Semester 8</h3></a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Why e.bookss?</h2>
+          <p>Everything a BS English student needs in one place.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card feature"><div class="icon">🔎</div><h3>Instant search</h3><p>Search by book title, author or subject and see results as you type.</p></div>
+          <div class="card feature"><div class="icon">🗂️</div><h3>Filter by course area</h3><p>Literature, drama, poetry, linguistics, theory, postcolonial studies and ELT.</p></div>
+          <div class="card feature"><div class="icon">⭐</div><h3>Save your reading list</h3><p>Star books to build your own list. It stays saved in your browser.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> e.bookss · Made for BS English students · <a href="about.html">About</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

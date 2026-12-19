@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books – e.bookss</title>
+  <meta name="description" content="Search and filter BS English course books by semester and subject.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">e<span>.</span>bookss</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <nav>
+        <ul id="navList">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="books.html" class="active">Books</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <h1>Course Books</h1>
+        <p>Search by title or author, then filter by semester and subject.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search books, authors, subjects…" aria-label="Search books">
+        <select id="semester" aria-label="Semester">
+          <option value="">All semesters</option>
+          <option value="1">Semester 1</option><option value="2">Semester 2</option>
+          <option value="3">Semester 3</option><option value="4">Semester 4</option>
+          <option value="5">Semester 5</option><option value="6">Semester 6</option>
+          <option value="7">Semester 7</option><option value="8">Semester 8</option>
+        </select>
+        <select id="category" aria-label="Category"><option value="">All categories</option></select>
+        <label style="display:flex;align-items:center;gap:6px;padding:0 6px;"><input type="checkbox" id="savedOnly"> Saved only</label>
+      </div>
+
+      <div class="note">Semester placement is a general guide. Course outlines differ by university, so always check your own outline. "Search Book" and "Find PDF" open a web search; use legal sources and your library.</div>
+
+      <p class="result-info" id="resultInfo"></p>
+      <div class="grid grid-3" id="bookGrid"></div>
+      <div class="empty" id="empty"><h3>No books found</h3><p>Try a different search or clear the filters.</p></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> e.bookss · Made for BS English students · <a href="about.html">About</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

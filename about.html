@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About – e.bookss</title>
+  <meta name="description" content="About e.bookss and how to suggest a book.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">e<span>.</span>bookss</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <nav>
+        <ul id="navList">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <h1>About e.bookss</h1>
+        <p>A simple guide to course books for BS English students.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container two-col">
+        <div>
+          <h2 style="color:var(--brand);margin-bottom:12px">Our purpose</h2>
+          <p style="color:var(--muted);margin-bottom:22px">e.bookss helps BS English students quickly find the books their courses ask for, from literary classics and drama to linguistics, theory and ELT. Instead of hunting through scattered outlines, you get one clean, searchable list.</p>
+          <h2 style="color:var(--brand);margin-bottom:12px">How to use it</h2>
+          <ol class="steps">
+            <li>Open the <a href="books.html">Books</a> page.</li>
+            <li>Search a title or author, or filter by semester and subject.</li>
+            <li>Star books to build your personal reading list.</li>
+            <li>Use "Search Book" to look for the book, and check your university library for legal copies.</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3>Suggest a book</h3>
+          <p>Is a course book missing? Send us the title and we will add it.</p>
+          <form id="contactForm">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Book title, author and semester</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <br><br>
+            <button type="submit" class="btn btn-brand">Send suggestion</button>
+            <p class="form-msg" id="formMsg">Your email app should open now. Just press send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> e.bookss · Made for BS English students · <a href="books.html">Browse books</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
